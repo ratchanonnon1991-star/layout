@@ -1,0 +1,55 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+.aa {
+    height: 50px;
+    padding: 10px 10px;
+    width: 150px;
+background: rgb(248, 250, 252);
+border: 1px solid rgb(226, 232, 240);
+    position: relative;
+    display: inline-flex;
+    border-radius: 10px;
+    /* margin: 10px 20px; */
+}
+
+.btn {
+    /* display: inline-block; */
+    /* height: 70px; */
+    position: relative;
+    border: 1px solid wheat;
+    font-size: 20px;
+    display: flex;
+    width: 30px;
+    /* margin: 30px; */
+    margin: auto;
+    height: 30px;
+    background-color: white;
+    border-radius: 5px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.btn1 {
+    background-color: red;
+    position: absolute;
+display: inline-block;
+    border-radius: 9999px;
+    font-size: 10px;
+    width: 11px;
+    left: 20px;
+    top: -8px;
+    color: white;
+    z-index: 1;
+    /* border: 1px solid red; */
+}
+
+.badge {
+    font-size: 30px;
+    background-color: rebeccapurple;
+    position: absolute;
+}
